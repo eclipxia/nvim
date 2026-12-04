@@ -202,6 +202,11 @@ return {
 						settings = project_settings,
 					},
 					on_attach = on_attach,
+					-- Scrollable picker with "implement all required" / "override all
+					-- inherited" shortcuts instead of the numbered text prompt.
+					commands = {
+						["java.action.overrideMethodsPrompt"] = require("java_override").prompt,
+					},
 				}
 			end
 

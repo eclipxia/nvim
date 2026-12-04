@@ -19,35 +19,35 @@ return {
 			desc = "Harpoon Menu",
 		},
 		{
-			"<leader>!",
+			"<leader>1",
 			function()
 				require("harpoon"):list():select(1)
 			end,
 			desc = "Harpoon File 1",
 		},
 		{
-			"<leader>@",
+			"<leader>2",
 			function()
 				require("harpoon"):list():select(2)
 			end,
 			desc = "Harpoon File 2",
 		},
 		{
-			"<leader>#",
+			"<leader>3",
 			function()
 				require("harpoon"):list():select(3)
 			end,
 			desc = "Harpoon File 3",
 		},
 		{
-			"<leader>$",
+			"<leader>4",
 			function()
 				require("harpoon"):list():select(4)
 			end,
 			desc = "Harpoon File 4",
 		},
 		{
-			"<leader>%",
+			"<leader>5",
 			function()
 				require("harpoon"):list():select(5)
 			end,
